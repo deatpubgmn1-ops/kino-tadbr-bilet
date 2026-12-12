@@ -1,0 +1,6 @@
+{
+  "name": "EVENTLY",
+  "description": "O'zbekiston bo'ylab konsertlar, festivallar, teatr, biznes va texnologiya tadbirlarini kashf etish va chiptalarni demo bron qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
